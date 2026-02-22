@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - VetPet</title>
+    <!--<link rel="stylesheet" href="css/estilos.css">-->
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/vetPet.jpg" alt="Logo VetPet" class="logo-image" width="350px">
+                </a>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+                <li><a href="login.html">Mi Cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contacto-container">
+        <h1>Contacta con Nosotros</h1>
+        
+        <div class="contacto-layout">
+            <section class="formulario-contacto">
+                <h2>Pide tu Cita</h2>
+                <form id="form-contacto">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" required title="Introduce tu nombre completo">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required title="Introduce un email válido">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{9}" title="Introduce un teléfono válido de 9 dígitos">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mascota">Nombre de tu mascota</label>
+                        <input type="text" id="mascota" name="mascota" title="Nombre de tu mascota">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipo-mascota">Tipo de mascota</label>
+                        <select id="tipo-mascota" name="tipo-mascota">
+                            <option value="">Selecciona una opción</option>
+                            <option value="perro">Perro</option>
+                            <option value="gato">Gato</option>
+                            <option value="conejo">Conejo</option>
+                            <option value="ave">Ave</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fecha-cita">Fecha preferida para la cita *</label>
+                        <input type="text" id="fecha-cita" name="fecha-cita" required title="Selecciona una fecha para tu cita">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="hora-cita">Hora preferida</label>
+                        <input type="text" id="hora-cita" name="hora-cita" title="Selecciona una hora">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivo">Motivo de la consulta *</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Selecciona un motivo</option>
+                            <option value="revision">Revisión general</option>
+                            <option value="vacunacion">Vacunación</option>
+                            <option value="urgencia">Urgencia</option>
+                            <option value="cirugia">Cirugía</option>
+                            <option value="peluqueria">Peluquería</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje adicional</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" title="Cuéntanos más detalles sobre la consulta"></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="privacidad" name="privacidad" required>
+                        <label for="privacidad">Acepto la política de privacidad *</label>
+                    </div>
+
+                    <button type="submit" class="btn-primario">Enviar Solicitud</button>
+                </form>
+
+                <div id="mensaje-confirmacion" style="display: none;">
+                    <h3>✅ Solicitud enviada correctamente</h3>
+                    <p>Nos pondremos en contacto contigo pronto para confirmar la cita.</p>
+                </div>
+            </section>
+
+            <aside class="info-contacto">
+                <div class="info-card">
+                    <h3>📍 Dirección</h3>
+                    <p>Calle Ejemplo, 123</p>
+                    <p>50001 Zaragoza</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📞 Teléfono</h3>
+                    <p>976 123 456</p>
+                    <p>Urgencias 24h: 606 123 456</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📧 Email</h3>
+                    <p>info@vetpet.es</p>
+                    <p>citas@vetpet.es</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🕐 Horario</h3>
+                    <p><strong>Lunes - Viernes:</strong></p>
+                    <p>Mañanas: 9:00 - 14:00</p>
+                    <p>Tardes: 16:00 - 20:00</p>
+                    <p><strong>Sábados:</strong></p>
+                    <p>10:00 - 14:00</p>
+                    <p><strong>Domingos:</strong> Cerrado</p>
+                    <p class="urgencias">⚡ Urgencias 24h disponibles</p>
+                </div>
+
+                <div class="info-card mapa">
+                    <h3>📌 Ubicación</h3>
+                    <!-- Aquí iría un mapa de Google Maps -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2985.1610484501435!2d-0.8906911234149022!3d41.67383747126514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5914ed036a5991%3A0xc6c7d7e351834927!2sVeteriona%20Centro%20Veterinario!5e0!3m2!1ses!2ses!4v1710000000000!5m2!1ses!2ses" 
+                        width="100%" 
+                        height="250" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>VetPet</h3>
+                <p>Cuidando de tus mascotas desde 2010</p>
+            </div>
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p>📞 976 123 456</p>
+                <p>📧 info@vetpet.es</p>
+                <p>📍 Calle Ejemplo, 123 - Zaragoza</p>
+            </div>
+            <div class="footer-horario">
+                <h4>Horario</h4>
+                <p>Lunes - Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 14:00</p>
+                <p>Urgencias 24h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 VetPet - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/contacto.js"></script>
+</body>
+</html>

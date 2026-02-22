@@ -1,0 +1,283 @@
+/* SERVICIOS */
+.servicios-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.servicios-header h1 {
+    font-size: 2.5rem;
+    color: var(--color-primario);
+    margin-bottom: 0.5rem;
+}
+
+.servicios-header p {
+    color: var(--color-texto-claro);
+    font-size: 1.1rem;
+}
+
+/* Tabs Container */
+.tabs-container {
+    background-color: var(--color-blanco);
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    overflow: hidden;
+}
+
+/* Tabs Menu */
+.tabs-menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    background-color: #f8f9fa;
+    border-bottom: 3px solid var(--color-borde);
+    padding: 0;
+    margin: 0;
+}
+
+.tabs-menu li {
+    flex: 1 1 auto;
+    min-width: 150px;
+}
+
+.tabs-menu a {
+    display: block;
+    padding: 1rem 1.5rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--color-texto-claro);
+    font-weight: 600;
+    transition: var(--transicion);
+    border-bottom: 3px solid transparent;
+}
+
+.tabs-menu a:hover {
+    background-color: rgba(78, 205, 196, 0.1);
+    color: var(--color-primario);
+}
+
+/* Tab activo con estilos de jQuery UI */
+.ui-tabs .ui-tabs-nav .ui-tabs-anchor {
+    padding: 1rem 1.5rem;
+    color: var(--color-texto-claro);
+    font-weight: 600;
+}
+
+.ui-tabs .ui-tabs-nav .ui-state-active a,
+.ui-tabs .ui-tabs-nav .ui-tabs-active a {
+    color: var(--color-primario);
+    background-color: var(--color-blanco);
+    border-bottom: 3px solid var(--color-acento);
+}
+
+.ui-tabs .ui-tabs-nav {
+    background-color: #f8f9fa;
+    border: none;
+    border-bottom: 3px solid var(--color-borde);
+}
+
+.ui-tabs .ui-tabs-nav li {
+    border: none;
+    background: none;
+    margin: 0;
+}
+
+.ui-tabs .ui-tabs-nav .ui-state-hover {
+    background-color: rgba(78, 205, 196, 0.1);
+}
+
+/* Tab Content */
+.tab-content {
+    padding: 2rem;
+}
+
+.servicio-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.servicio-imagen {
+    position: sticky;
+    top: 100px;
+}
+
+.servicio-imagen figure {
+    margin: 0;
+    width: 100%;
+    height: 420px; 
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+.servicio-imagen img {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    object-fit: cover; 
+}
+
+.servicio-info h2 {
+    color: var(--color-primario);
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.servicio-descripcion {
+    color: var(--color-texto);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* Características del servicio */
+.servicio-caracteristicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.caracteristica {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 10px;
+    color: var(--color-texto);
+    font-weight: 500;
+    transition: var(--transicion);
+    border-left: 4px solid var(--color-acento);
+}
+
+.caracteristica:hover {
+    background-color: rgba(78, 205, 196, 0.1);
+    transform: translateX(5px);
+}
+
+/* Footer del servicio */
+.servicio-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    border-top: 2px solid var(--color-borde);
+}
+
+.servicio-footer .precio {
+    font-size: 2rem;
+    color: var(--color-secundario);
+    font-weight: 700;
+}
+
+.servicio-footer .precio.urgencia {
+    color: #ff5252;
+}
+
+.btn-servicio {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transicion);
+}
+
+.btn-servicio:hover {
+    background-color: #3dbdb4;
+    transform: scale(1.05);
+}
+
+.btn-servicio.urgencia {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+}
+
+.btn-servicio.urgencia:hover {
+    background-color: #ff5252;
+}
+
+/* Ocultar elementos de jQuery UI por defecto */
+.ui-widget-header {
+    background: none;
+    border: none;
+}
+
+.ui-widget-content {
+    border: none;
+    background: var(--color-blanco);
+}
+
+.ui-state-default {
+    border: none;
+    background: none;
+}
+
+/* Responsive */
+@media screen and (max-width: 968px) {
+    .tabs-menu {
+        flex-direction: column;
+    }
+
+    .tabs-menu li {
+        min-width: 100%;
+    }
+
+    .servicio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .servicio-imagen {
+        position: static;
+        top: 0;
+    }
+
+    .servicio-imagen figure {
+        height: 280px;
+    }
+
+    .servicio-caracteristicas {
+        grid-template-columns: 1fr;
+    }
+
+    .servicio-footer {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .btn-servicio {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .servicios-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .tabs-menu a {
+        padding: 0.8rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .tab-content {
+        padding: 1.5rem 1rem;
+    }
+
+    .servicio-info h2 {
+        font-size: 1.5rem;
+    }
+
+    .servicio-descripcion {
+        font-size: 1rem;
+    }
+
+    .servicio-footer .precio {
+        font-size: 1.5rem;
+    }
+
+    .servicio-imagen figure {
+        height: 220px;
+    }
+}

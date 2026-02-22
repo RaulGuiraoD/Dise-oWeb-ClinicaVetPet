@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta - VetPet</title>
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/vetPet.jpg" alt="Logo VetPet" class="logo-image" width="350px">
+                </a>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html" class="active">Mi Cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        <!-- Sección de Login -->
+        <section id="login-section" class="login-form-section">
+            <h1>Accede a tu Cuenta</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Usuario</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn-primario">Iniciar Sesión</button>
+                <p class="hint-login">Usa cualquier usuario/contraseña para acceder</p>
+            </form>
+        </section>
+
+        <!-- Sección de Eventos (oculta) -->
+        <section id="eventos-section" style="display: none;">
+            <div class="eventos-header">
+                <h1>Bienvenido, <span id="nombre-usuario"></span>! 👋</h1>
+                <button id="btn-logout" class="btn-primario">Cerrar Sesión</button>
+            </div>
+
+            <div class="eventos-layout">
+                <div class="eventos-disponibles">
+                    <h2>Eventos Disponibles</h2>
+                    <div class="eventos-grid">
+                        <div class="evento-card" data-evento-id="1" data-evento-nombre="Taller de Adiestramiento Canino">
+                            <div class="evento-info">
+                                <h3>Taller de Adiestramiento Canino</h3>
+                                <p>📅 15 de Marzo, 2025</p>
+                                <p>🕐 10:00 - 13:00</p>
+                                <p>📍 Centro VetPet</p>
+                                <p class="evento-desc">Aprende técnicas básicas de adiestramiento con expertos.</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+
+                        <div class="evento-card" data-evento-id="2" data-evento-nombre="Jornada de Vacunación Gratuita">
+                            <div class="evento-info">
+                                <h3>Jornada de Vacunación Gratuita</h3>
+                                <p>📅 22 de Marzo, 2025</p>
+                                <p>🕐 9:00 - 18:00</p>
+                                <p>📍 Centro VetPet</p>
+                                <p class="evento-desc">Vacunación gratuita para mascotas necesitadas.</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+
+                        <div class="evento-card" data-evento-id="3" data-evento-nombre="Charla sobre Nutrición Animal">
+                            <div class="evento-info">
+                                <h3>Charla sobre Nutrición Animal</h3>
+                                <p>📅 5 de Abril, 2025</p>
+                                <p>🕐 18:00 - 20:00</p>
+                                <p>📍 Salón de Actos</p>
+                                <p class="evento-desc">Descubre cómo alimentar correctamente a tu mascota.</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+
+                        <div class="evento-card" data-evento-id="4" data-evento-nombre="Concurso de Mascotas">
+                            <div class="evento-info">
+                                <h3>Concurso de Mascotas</h3>
+                                <p>📅 20 de Abril, 2025</p>
+                                <p>🕐 11:00 - 14:00</p>
+                                <p>📍 Parque Central</p>
+                                <p class="evento-desc">¡Participa en nuestro concurso anual!</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+
+                        <div class="evento-card" data-evento-id="5" data-evento-nombre="Taller de Primeros Auxilios">
+                            <div class="evento-info">
+                                <h3>Taller de Primeros Auxilios</h3>
+                                <p>📅 10 de Mayo, 2025</p>
+                                <p>🕐 16:00 - 19:00</p>
+                                <p>📍 Centro VetPet</p>
+                                <p class="evento-desc">Aprende a actuar en emergencias con tu mascota.</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+
+                        <div class="evento-card" data-evento-id="6" data-evento-nombre="Adopción Responsable">
+                            <div class="evento-info">
+                                <h3>Adopción Responsable</h3>
+                                <p>📅 25 de Mayo, 2025</p>
+                                <p>🕐 10:00 - 17:00</p>
+                                <p>📍 Centro VetPet</p>
+                                <p class="evento-desc">Jornada especial para adoptar mascotas.</p>
+                            </div>
+                            <button class="btn-apuntarse">Apuntarse</button>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="mis-eventos-sidebar">
+                    <h2>📋 Mis Eventos</h2>
+                    <p class="info-reordenar">Arrastra para reordenar</p>
+                    <ul id="lista-mis-eventos" class="lista-eventos-inscritos">
+                        <li class="evento-vacio">No estás inscrito en ningún evento</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>VetPet</h3>
+                <p>Cuidando de tus mascotas desde 2010</p>
+            </div>
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p>📞 976 123 456</p>
+                <p>📧 info@vetpet.es</p>
+                <p>📍 Calle Ejemplo, 123 - Zaragoza</p>
+            </div>
+            <div class="footer-horario">
+                <h4>Horario</h4>
+                <p>Lunes - Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 14:00</p>
+                <p>Urgencias 24h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 VetPet - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/eventos.js"></script>
+</body>
+</html>

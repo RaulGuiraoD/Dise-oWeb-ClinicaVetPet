@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - VetPet</title>
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/vetPet.jpg" alt="Logo VetPet" class="logo-image" width="350px">
+                </a>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="servicios.html" class="active">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html">Mi Cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="servicios-container">
+        <div class="servicios-header">
+            <h1>Nuestros Servicios</h1>
+            <p>Selecciona un servicio para ver más información</p>
+        </div>
+
+        <div id="tabs-servicios" class="tabs-container">
+            <ul class="tabs-menu">
+                <li><a href="#tab-1">🏥 Consultas</a></li>
+                <li><a href="#tab-2">💉 Vacunación</a></li>
+                <li><a href="#tab-3">⚕️ Cirugía</a></li>
+                <li><a href="#tab-4">🔬 Análisis</a></li>
+                <li><a href="#tab-5">📸 Diagnóstico</a></li>
+                <li><a href="#tab-6">✂️ Peluquería</a></li>
+                <li><a href="#tab-7">🏨 Hospitalización</a></li>
+                <li><a href="#tab-8">🚨 Urgencias 24h</a></li>
+            </ul>
+
+            <div id="tab-1" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/consultaVet.jpg" alt="Zona consulta Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Consultas Veterinarias</h2>
+                        <p class="servicio-descripcion">Atención médica general para tu mascota. Nuestros veterinarios realizan revisiones completas, diagnósticos y tratamientos personalizados.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Revisión general completa</div>
+                            <div class="caracteristica">✓ Diagnóstico de enfermedades</div>
+                            <div class="caracteristica">✓ Tratamiento de patologías</div>
+                            <div class="caracteristica">✓ Seguimiento médico</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 35€</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-2" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/vacunaciónVet.jpg" alt="Zona Vacunacion Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Vacunación y Desparasitación</h2>
+                        <p class="servicio-descripcion">Programas completos de vacunación y desparasitación adaptados a las necesidades específicas de tu mascota.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Vacunas obligatorias</div>
+                            <div class="caracteristica">✓ Vacunas recomendadas</div>
+                            <div class="caracteristica">✓ Desparasitación interna y externa</div>
+                            <div class="caracteristica">✓ Cartilla sanitaria</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 25€</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-3" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/quirofanoVet.jpg" alt="Zona Quirofano Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Cirugía</h2>
+                        <p class="servicio-descripcion">Quirófano equipado con la última tecnología para cirugías generales y especializadas con total seguridad.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Esterilizaciones y castraciones</div>
+                            <div class="caracteristica">✓ Cirugías de tejidos blandos</div>
+                            <div class="caracteristica">✓ Cirugías traumatológicas</div>
+                            <div class="caracteristica">✓ Anestesia segura</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Consultar precio</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-4" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/laboratorioVet.jpg" alt="Zona Laboratorio Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Análisis Clínicos</h2>
+                        <p class="servicio-descripcion">Laboratorio propio para análisis rápidos y precisos. Resultados disponibles en 24-48 horas.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Análisis de sangre completos</div>
+                            <div class="caracteristica">✓ Análisis de orina</div>
+                            <div class="caracteristica">✓ Pruebas hormonales</div>
+                            <div class="caracteristica">✓ Test de enfermedades infecciosas</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 40€</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-5" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/rayosXVet.jpg" alt="Zona Radiografías Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Diagnóstico por Imagen</h2>
+                        <p class="servicio-descripcion">Equipamiento avanzado de diagnóstico por imagen para detección precisa de problemas de salud.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Radiografías digitales</div>
+                            <div class="caracteristica">✓ Ecografías</div>
+                            <div class="caracteristica">✓ Electrocardiogramas</div>
+                            <div class="caracteristica">✓ Informes detallados</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 50€</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-6" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/peluqueriaVet.jpg" alt="Zona Peluqueria Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Peluquería y Estética</h2>
+                        <p class="servicio-descripcion">Servicios de peluquería profesional para que tu mascota luzca siempre perfecta y saludable.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Baño y secado</div>
+                            <div class="caracteristica">✓ Corte de pelo</div>
+                            <div class="caracteristica">✓ Corte de uñas</div>
+                            <div class="caracteristica">✓ Limpieza de oídos</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 20€</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-7" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/hospitalizacionVet.jpg" alt="Zona Hospitalizacion Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Hospitalización</h2>
+                        <p class="servicio-descripcion">Instalaciones de hospitalización con atención veterinaria las 24 horas del día para tu mascota.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Boxes individuales climatizados</div>
+                            <div class="caracteristica">✓ Monitorización continua</div>
+                            <div class="caracteristica">✓ Atención veterinaria 24h</div>
+                            <div class="caracteristica">✓ Fluidoterapia y medicación</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio">Desde 60€/día</span>
+                            <a href="contacto.html" class="btn-servicio">Pedir Cita</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tab-8" class="tab-content">
+                <div class="servicio-grid">
+                    <figure class="servicio-imagen">
+                        <img src="assets/Servicios/urgenciasVet.jpg" alt="Zona Urgencias Veterinaria">
+                    </figure>
+                    <div class="servicio-info">
+                        <h2>Urgencias 24h</h2>
+                        <p class="servicio-descripcion">Servicio de urgencias disponible las 24 horas del día, los 365 días del año para cualquier emergencia.</p>
+                        <div class="servicio-caracteristicas">
+                            <div class="caracteristica">✓ Atención inmediata</div>
+                            <div class="caracteristica">✓ Veterinarios especializados</div>
+                            <div class="caracteristica">✓ Equipamiento completo</div>
+                            <div class="caracteristica">✓ Sin cita previa</div>
+                        </div>
+                        <div class="servicio-footer">
+                            <span class="precio urgencia">Consultar:</span>
+                            <a href="contacto.html" class="btn-servicio urgencia">Contactar Urgencias</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>VetPet</h3>
+                <p>Cuidando de tus mascotas desde 2010</p>
+            </div>
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p>📞 976 123 456</p>
+                <p>📧 info@vetpet.es</p>
+                <p>📍 Calle Ejemplo, 123 - Zaragoza</p>
+            </div>
+            <div class="footer-horario">
+                <h4>Horario</h4>
+                <p>Lunes - Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 14:00</p>
+                <p>Urgencias 24h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 VetPet - Todos los derechos reservados</p>
+        </div>
+    </footer>
+</body>
+</html

@@ -1,0 +1,125 @@
+/* CONTACTO */
+.contacto-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.formulario-contacto {
+    background-color: var(--color-blanco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+}
+
+.formulario-contacto h2 {
+    color: var(--color-primario);
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--color-borde);
+    border-radius: 10px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    transition: var(--transicion);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-acento);
+    box-shadow: 0 0 0 3px rgba(78, 205, 196, 0.1);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox-group input {
+    width: auto;
+}
+
+/* Info de contacto */
+.info-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    transition: var(--transicion);
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-hover);
+}
+
+.info-card h3 {
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+}
+
+.info-card p {
+    margin-bottom: 0.5rem;
+}
+
+.urgencias {
+    color: var(--color-secundario);
+    font-weight: 600;
+}
+
+/* Mensaje de confirmación */
+#mensaje-confirmacion {
+    background-color: #d4edda;
+    border: 2px solid var(--color-acento);
+    color: #155724;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#mensaje-confirmacion h3 {
+    margin-bottom: 0.5rem;
+    color: #155724;
+}
+
+/* Responsive */
+@media screen and (max-width: 968px) {
+    .contacto-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .formulario-contacto, .info-card {
+        padding: 1.5rem;
+    }
+
+    .formulario-contacto h2 {
+        font-size: 1.5rem;
+    }
+}

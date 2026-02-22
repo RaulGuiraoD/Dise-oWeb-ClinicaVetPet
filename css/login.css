@@ -1,0 +1,248 @@
+/* LOGIN Y EVENTOS */
+.login-form-section {
+    max-width: 500px;
+    margin: 3rem auto;
+    background-color: var(--color-blanco);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+}
+
+.login-form-section h1 {
+    color: var(--color-primario);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hint-login {
+    text-align: center;
+    color: var(--color-texto-claro);
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid var(--color-borde);
+    border-radius: 10px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    transition: var(--transicion);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(74, 157, 142, 0.1);
+}
+
+.eventos-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+}
+
+.eventos-header h1 {
+    color: var(--color-primario);
+}
+
+.eventos-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 2rem;
+}
+
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.evento-card {
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    transition: var(--transicion);
+}
+
+.evento-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-hover);
+}
+
+.evento-info h3 {
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+}
+
+.evento-info p {
+    margin-bottom: 0.5rem;
+    color: var(--color-texto-claro);
+}
+
+.evento-desc {
+    margin-top: 1rem;
+    color: var(--color-texto);
+}
+
+.btn-apuntarse {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.btn-apuntarse:hover {
+    background-color: #3dbdb4;
+}
+
+
+/* Sidebar de eventos inscritos */
+.mis-eventos-sidebar {
+    background-color: var(--color-blanco);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: var(--sombra);
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.mis-eventos-sidebar h2 {
+    color: var(--color-primario);
+    margin-bottom: 1rem;
+}
+
+.info-reordenar {
+    color: var(--color-texto-claro);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-align: center;
+    background-color: rgba(78, 205, 196, 0.1);
+    padding: 0.5rem;
+    border-radius: 8px;
+}
+
+.lista-eventos-inscritos {
+    list-style: none;
+    min-height: 200px;
+}
+
+.evento-vacio {
+    text-align: center;
+    color: var(--color-texto-claro);
+    padding: 2rem 0;
+}
+
+.evento-inscrito {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: move;
+    transition: var(--transicion);
+    border-left: 4px solid var(--color-acento);
+}
+
+.evento-inscrito:hover {
+    background-color: rgba(78, 205, 196, 0.2);
+}
+
+.evento-inscrito.ui-sortable-helper {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: scale(1.02);
+    background-color: rgba(78, 205, 196, 0.3);
+}
+
+.ui-sortable-placeholder {
+    background-color: rgba(78, 205, 196, 0.2);
+    border: 2px dashed var(--color-acento);
+    border-radius: 10px;
+    visibility: visible !important;
+    height: 60px !important;
+    margin-bottom: 0.5rem;
+}
+
+.evento-inscrito-nombre {
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.btn-eliminar-evento {
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: var(--transicion);
+}
+
+.btn-eliminar-evento:hover {
+    background-color: #ff5252;
+}
+
+/* Responsive */
+@media screen and (max-width: 968px) {
+    .eventos-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .mis-eventos-sidebar {
+        position: static;
+        top: 0;
+    }
+
+    .eventos-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+
+    .eventos-header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+        padding: 1rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .eventos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .login-form-section {
+        margin: 1.5rem auto;
+        padding: 1.5rem;
+    }
+
+    .mis-eventos-sidebar, .evento-card {
+        padding: 1rem;
+    }
+}

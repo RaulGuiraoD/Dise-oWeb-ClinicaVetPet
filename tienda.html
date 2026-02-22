@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - VetPet</title>
+    <!--<link rel="stylesheet" href="css/estilos.css">-->
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/tienda.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/vetPet.jpg" alt="Logo VetPet" class="logo-image" width="350px">
+                </a>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="tienda.html" class="active">Tienda</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="login.html">Mi Cuenta</a></li>
+            </ul>
+            <!--<div class="carrito-icon">
+                🛒 <span id="carrito-contador">0</span> <br>
+            </div>-->
+        </nav>
+    </header>
+
+    <main class="tienda-container">
+        <h1>Nuestra Tienda</h1>
+        
+        <div class="tienda-layout">
+            <section class="productos-grid">
+                <div class="producto-item" data-id="1" data-nombre="Pienso Premium Perro" data-precio="29.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/piensoPremiumPerro.jpg" alt="pienso premium perro">
+                    </figure>
+                    <h3>Pienso Premium Perro</h3>
+                    <p class="descripcion">Alimento completo para perros adultos, 15kg</p>
+                    <p class="precio">29,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="2" data-nombre="Pienso Gatos" data-precio="24.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/piernsoPremiumGato.jpg" alt="pienso premium gato">
+                    </figure>
+                    <h3>Pienso Gatos</h3>
+                    <p class="descripcion">Alimento premium para gatos, 10kg</p>
+                    <p class="precio">24,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="3" data-nombre="Juguete Kong" data-precio="12.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/jugueteKong.jpg" alt="juguete kong">
+                    </figure>
+                    <h3>Juguete Kong</h3>
+                    <p class="descripcion">Juguete interactivo resistente</p>
+                    <p class="precio">12,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="4" data-nombre="Collar Antipulgas" data-precio="18.50">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/collarAntiPulgas.jpg" alt="Collar Antipulgas">
+                    </figure>
+                    <h3>Collar Antipulgas</h3>
+                    <p class="descripcion">Protección 8 meses</p>
+                    <p class="precio">18,50€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="5" data-nombre="Cama Acolchada" data-precio="34.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/camaAcolchada.jpg" alt="Cama Acolchada">
+                    </figure>
+                    <h3>Cama Acolchada</h3>
+                    <p class="descripcion">Cama confortable tamaño M</p>
+                    <p class="precio">34,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="6" data-nombre="Snacks Dental" data-precio="8.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/snacksDentales.jpg" alt="snacks dentales">
+                    </figure>
+                    <h3>Snacks Dental</h3>
+                    <p class="descripcion">Cuidado dental natural, 500g</p>
+                    <p class="precio">8,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="7" data-nombre="Transportín" data-precio="45.00">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/transportinn.jpg" alt="transportin">
+                    </figure>
+                    <h3>Transportín</h3>
+                    <p class="descripcion">Transportín homologado IATA</p>
+                    <p class="precio">45,00€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+
+                <div class="producto-item" data-id="8" data-nombre="Arena para Gatos" data-precio="14.99">
+                    <figure class="producto-imagen">
+                        <img src="assets/Tienda/arenaGatos.jpg" alt="arena para gatos">
+                    </figure>
+                    <h3>Arena para Gatos</h3>
+                    <p class="descripcion">Arena aglomerante sin polvo, 10L</p>
+                    <p class="precio">14,99€</p>
+                    <div class="cantidad-control">
+                        <label>Cantidad:</label>
+                        <input type="number" class="cantidad-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="btn-agregar">Añadir al Carrito</button>
+                </div>
+            </section>
+
+            <aside class="carrito-sidebar">
+                <h2>🛒 Mi Carrito</h2> <br>
+                <div id="carrito-items">
+                    <p class="carrito-vacio">El carrito está vacío</p>
+                </div>
+                <div class="carrito-total">
+                    <h3>Total: <span id="total-precio">0,00€</span></h3>
+                    <button class="btn-finalizar" id="btn-finalizar">Finalizar Compra</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>VetPet</h3>
+                <p>Cuidando de tus mascotas desde 2010</p>
+            </div>
+            <div class="footer-contacto">
+                <h4>Contacto</h4>
+                <p>📞 976 123 456</p>
+                <p>📧 info@vetpet.es</p>
+                <p>📍 Calle Ejemplo, 123 - Zaragoza</p>
+            </div>
+            <div class="footer-horario">
+                <h4>Horario</h4>
+                <p>Lunes - Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 14:00</p>
+                <p>Urgencias 24h</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 VetPet - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/tienda.js"></script>
+</body>
+</html>
